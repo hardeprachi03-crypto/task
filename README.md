@@ -1,1 +1,1 @@
-# task
+In this task, I configured rules using Windows Defender Firewall to block inbound traffic on port 23 (Telnet) and tested the rule successfully. The firewall prevented unauthorized access as expected. This practical helped me understand how Windows Firewall filters and controls network traffic to improve system security.
